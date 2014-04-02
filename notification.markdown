@@ -1,7 +1,7 @@
 通知関連まとめ
 ・git関連の通知：緑色
 　・gitlabからの通知
-　　From = gitlab  
+　　From = gitlab
 　　hook = pushイベントのみ
 　　room = getmovie(ポップアップあり), notification 
 　　file = /home/htdocs/115.30.19.163/GetMovieSP/pushEventsHook.php
