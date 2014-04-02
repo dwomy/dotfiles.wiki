@@ -21,6 +21,4 @@
 　hook = 受信のみ
 　＊通知がくるまで最大で１０分程度のタイムラグがあるっぽい。email→gmail→zapier→hipchatのため、この仕様のままだと改善は難しいか。
 　room = getmovie(ポップアップあり)
-   file = なし 
-　　　  email→gmailは長根さんに設定してもらった
-            gmail→hipchatはzapierで設定
+   file = なし email→gmailは長根さんに設定してもらった　gmail→hipchatはzapierで設定
