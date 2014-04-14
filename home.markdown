@@ -19,3 +19,6 @@ device idに該当する会員がいない
 購入履歴が存在しない
 ・OK
 問題なし
+
+リンク
+[git](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/git)
