@@ -6,7 +6,7 @@
 ・chore
 　その他のストーリー。ポイントは設定しない。
 ・release
-　acceptedになっているストーリーで、本番サーバーに展開待ちのストーリー。
+　ストーリーの区切りで設定する。複数のフィーチャーをまとめてreleaseする際などに利用
 
 ステータスについて
 ・記載無し(unstart)→start→finish→deliver→accept/rejectの順に変わっていく。
