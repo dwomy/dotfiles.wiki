@@ -1,5 +1,9 @@
-[スマートフォン版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
-[ガラケー版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-getmovie)
+### サービス概要
+#### [スマートフォン版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
+
+
+
+#### [ガラケー版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-getmovie)
 
 
 マイページ
