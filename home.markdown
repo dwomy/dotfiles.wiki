@@ -1,3 +1,7 @@
+[スマートフォン版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
+[ガラケー版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-getmovie)
+
+
 マイページ
 　メインフォルダ
 　　取得順、新着順、マイベスト順とあるが、マイベスト順だけテンプレートが違う。
