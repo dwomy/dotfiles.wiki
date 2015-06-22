@@ -57,3 +57,20 @@ WELOX用 :
 *smtpサーバ接続先は"ri.getmovie.jp"を指定。
 *DNSラウンドロビンによりr1i,r2iに順番で接続。
 *r1i,r2iにて何らかの理由で送れなかった場合にはr3iに転送。
+
+
+### ログ収集ツール
+#### fluentd
+http://i.getmovie.jp:888/#/dashboard
+
+BASIC認証
+　ID : welox
+　PW : welo32I0
+
+### munin
+http://122.208.118.201:88/munin/
+
+BASIC認証
+　ID : iget
+　PW : KQXgBdqM
+
