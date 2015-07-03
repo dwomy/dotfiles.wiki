@@ -1,4 +1,20 @@
-### サービス概要
+# スマートフォン版
+## 本番環境
+フロント :: http://i.getmovie.jp/
+管理画面 :: http://i.getmovie.jp/backend.php
+
+## 開発環境
+フロント :: http://stgi.getmovie.jp/
+管理画面 :: http://stgi.getmovie.jp/backend.php
+
+
+## [管理画面]()
+## [サーバ情報]()
+## [ツール]()
+## []
+
+
+
 #### スマートフォン版
 ##### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
 ##### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/about-i.getmovie)
