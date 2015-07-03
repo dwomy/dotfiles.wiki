@@ -1,5 +1,5 @@
-### WEB/DBサーバ
-#### スペック/用途
+## WEB/DBサーバ
+### スペック/用途
 |host|IP|CPU|MEM|DISK|
 |:--:|:--:|:--:|:--:|:--:|
 |lb1|115.30.2.44|Xeon E31265L V2 (2.50GHz)|4GB|160GB (SWRAID1)|
@@ -15,30 +15,30 @@
 |sdb01|172.16.13.24|Xeon E5-2670 *2|32GB|SAS 300GB * 4 RAID10|
 |sdb02|172.16.13.25|Xeon E5-2670 *2|32GB|SAS 300GB * 4 RAID10|
 
-#### 備考
+### 備考
 *www11からwww12～www17に対して5分毎に自動でrsync実行。
 *プログラム本番反映の際はwww11に対してpulld後、www12～www17に対して手動でrsyncを実行。
 *FW/router機能の溢れ(routerのiptablesに記録できるパケット数上限超過)への対応として、毎月1の10:55にルーター(LB)のiptablesを再起動するように設定。(2014/12/08)
 
-#### サーバ変更履歴
+### サーバ変更履歴
 2014/11/11
 　新DBサーバとしてsdb01,sdb02を追加(ビットアイルレンタルサーバ)
 　旧DBサーバはwww16,www17として再利用
 
 
-### メールリレーサーバ
-#### スペック/用途
+## メールリレーサーバ
+### スペック/用途
 |host|IP|管理画面URL|
 |:--:|:--:|:--:|
 |r1i.getmovie.jp|115.30.2.28-32|http://r1i.getmovie.jp/mp/|
 |r2i.getmovie.jp|182.236.102.162-166|http://r2i.getmovie.jp/mp/|
 |r3i.getmovie.jp|115.30.19.238-242|http://r3i.getmovie.jp/mp/|
 
-#### 管理画面BASIC認証 (各サーバ共通)
-　ID : igetsender
-　PW : 4uJ7Ygn.
+### 管理画面BASIC認証 (各サーバ共通)
+ID : igetsender
+PW : 4uJ7Ygn.
 
-#### 備考
+### 備考
 *smtpサーバ接続先は"ri.getmovie.jp"を指定。
 *DNSラウンドロビンによりr1i,r2iに順番で接続。
 *r1i,r2iにて何らかの理由で送れなかった場合にはr3iに転送。
