@@ -1,7 +1,8 @@
 ### サービス概要
-#### [スマートフォン版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
-##### 管理画面
-##### サーバ関連
+#### スマートフォン版
+##### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
+##### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/about-i.getmovie)
+##### [ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/about-i.getmovie)
 
 
 #### [ガラケー版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-getmovie)
