@@ -1,5 +1,6 @@
 ## category
 ページのカテゴリー
+
 ```
 CREATE TABLE `category` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
