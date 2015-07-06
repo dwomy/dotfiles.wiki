@@ -1,16 +1,16 @@
 ### スマートフォン版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_server)
-#### [機能]()
-#### [データベース]()
-#### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
 #### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
+#### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
+#### [機能]()
+#### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
 
 ### ガラケー版
 #### [サーバ情報]()
+#### [管理画面]()
+#### [各種ツール]()
 #### [機能]()
 #### [データベース]()
-#### [各種ツール]()
-#### [管理画面]()
 
 
 
