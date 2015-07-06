@@ -1,4 +1,4 @@
-##point_log
+## point_log
 購入情報、ポイントのログ
 
 ```
