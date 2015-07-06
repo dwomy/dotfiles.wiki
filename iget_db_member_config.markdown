@@ -1,5 +1,6 @@
 ## member_config
 会員情報
+
 ```
 CREATE TABLE `member_config` (
  `id` int(11) NOT NULL AUTO_INCREMENT,
