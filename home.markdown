@@ -4,6 +4,7 @@
 #### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
 #### [機能]()
 #### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
+####[よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
 
 ### ガラケー版
 #### [サーバ情報]()
