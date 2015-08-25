@@ -7,11 +7,7 @@
 #### [よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
 
 ### ガラケー版
-#### [サーバ情報]()
-#### [管理画面]()
-#### [各種ツール]()
-#### [機能]()
-#### [データベース]()
+#### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
 
 
 
