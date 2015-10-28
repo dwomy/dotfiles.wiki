@@ -6,9 +6,3 @@ BASIC認証
 ID :: iget
 PW :: KQXgBdqM
 
-### fluentd (ログ収集ツール)
-http://i.getmovie.jp:888/#/dashboard
-BASIC認証
-ID :: welox
-PW :: welo32I0
-
