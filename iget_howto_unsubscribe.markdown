@@ -11,3 +11,4 @@ delete from member_favorite where content_id in (ID);
 上記ファイル内のpublic static $nonActiveContentsに追加。
 依頼によっては「お気に入り」から削除する必要有（カートは存在しない）
 テーブルはfavorate
+delete from favorate where movie_id in(ID);
