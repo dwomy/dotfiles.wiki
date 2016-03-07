@@ -5,3 +5,4 @@
 #### [PC閲覧許可IPの追加](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto_add_ip)
 #### [検索NGワード追加](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto_ngword)
 #### [コンテンツ配信停止](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto_unsubscribe)
+#### [プロモーションの成果が反映されない件の調査方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto_promotion)
