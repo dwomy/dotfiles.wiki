@@ -24,6 +24,12 @@
     - config/welox.ymlでis_productionは0にしておく
 1. Apache側の設定
     - [ソースファイルのルート]kobincms/web をDocumentRootにする
+1 フロントエンドと管理画面(/backend_dev.php/)にアクセスを確認
+
+### その他ポイント
+
+- 管理画面の開発者モード
+- ブラウザでのテスト
 
 
 ## ガラケー版
