@@ -23,7 +23,7 @@
         - doctrineとslave1に接続するmysqlサーバの情報を記述
     - config/welox.ymlでis_productionは0にしておく
 1. Apache側の設定
-    - 
+    - [ソースファイルのルート]kobincms/web をDocumentRootにする
 
 
 ## ガラケー版
