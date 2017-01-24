@@ -4,6 +4,7 @@
 
 環境
 - PHP 5.3.3
+    - Symfony 1.3.6
 - MySQL 5.5.28
 - Apache 2.2.31
 
@@ -21,6 +22,8 @@
     - config/database.ymlにDB設定を記述
         - doctrineとslave1に接続するmysqlサーバの情報を記述
     - config/welox.ymlでis_productionは0にしておく
+1. Apache側の設定
+    - 
 
 
 ## ガラケー版
