@@ -17,8 +17,8 @@
         - master: 本番環境用
         - develop: 今後移行する予定だった新デザイン（現在はほぼ放置気味になっている
     - 基本的にstagingとmasterを持ってくればいいです
-1. DB(mysql)にデータを突っ込む
-    - ダンプデータを用意しとく
+1. DB(mysql)にダンプデータを突っ込む
+    - TODO:ダンプデータ
     - cms_condig.name = "base_url"のvalueをローカルのURLにしておく
 1. 設定ファイルの確認
     - config/database.ymlにDB設定を記述
