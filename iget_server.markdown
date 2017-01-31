@@ -20,6 +20,12 @@
 *プログラム本番反映の際はwww11に対してpulld後、www12～www17に対して手動でrsyncを実行。
 *FW/router機能の溢れ(routerのiptablesに記録できるパケット数上限超過)への対応として、毎月1の10:55にルーター(LB)のiptablesを再起動するように設定。(2014/12/08)
 
+### WEBサーバーへの接続
+
+webへの接続は ssh i.getmovie.jp -p 22221　でweb1
+その他のwebへの接続は、portの最後を対応するサーバーの数字に変更してください (web3は　ssh i.getmovie.jp -p 22223)
+mdbへの接続はwww1からssh db1を行い、sdbへはdb1でrootになった後　ssh db4 (sdb1) / ssh db5 (sdb2)
+
 ### サーバ変更履歴
 2014/11/11
 新DBサーバとしてsdb01,sdb02を追加(ビットアイルレンタルサーバ)
