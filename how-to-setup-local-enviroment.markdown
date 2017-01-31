@@ -26,10 +26,11 @@
     - config/welox.ymlでis_productionは0にしておく
 1. Apache側の設定
     - kobincms/web をDocumentRootにする
-1 フロントエンドと管理画面(/backend_dev.php/)にアクセスを確認
-1 ページとパーツの作成タスクを叩いてDBとテンプレートの同期をする
+1. ページとパーツの作成タスクを叩いてDBとテンプレートの同期をする
     - パーツ作成タスク: php symfony weloxcms:part-create
     - ページ作成タスク: php symfony weloxcms:page-create
+1. フロントエンドと管理画面(/backend_dev.php/)にアクセスを確認
+
 
 ### その他ポイント
 
