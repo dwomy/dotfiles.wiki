@@ -26,6 +26,11 @@ webへの接続は ssh i.getmovie.jp -p 22221　でweb1
 その他のwebへの接続は、portの最後を対応するサーバーの数字に変更してください (web3は　ssh i.getmovie.jp -p 22223)
 mdbへの接続はwww1からssh db1を行い、sdbへはdb1でrootになった後　ssh db4 (sdb1) / ssh db5 (sdb2)
 
+
+### ステージングサーバーへの接続
+
+ステージングサーバーへはssh stgi.getmovie.jp で接続してください
+
 ### サーバ変更履歴
 2014/11/11
 新DBサーバとしてsdb01,sdb02を追加(ビットアイルレンタルサーバ)
