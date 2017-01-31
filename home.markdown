@@ -1,3 +1,5 @@
+#### [ローカル環境構築](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/how-to-setup-local-enviroment)
+
 ### スマートフォン版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_server)
 #### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
