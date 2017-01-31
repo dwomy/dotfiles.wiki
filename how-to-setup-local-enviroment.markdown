@@ -25,7 +25,7 @@
         - doctrineとslave1に接続するmysqlサーバの情報を記述
     - config/welox.ymlでis_productionは0にしておく
 1. Apache側の設定
-    - [ソースファイルのルート]kobincms/web をDocumentRootにする
+    - kobincms/web をDocumentRootにする
 1 フロントエンドと管理画面(/backend_dev.php/)にアクセスを確認
 1 ページとパーツの作成タスクを叩いてDBとテンプレートの同期をする
     - パーツ作成タスク: php symfony weloxcms:part-create
