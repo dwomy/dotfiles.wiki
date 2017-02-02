@@ -28,10 +28,11 @@
 1. Apache側の設定
     - kobincms/web をDocumentRootにする
     - web配下は.htaccessできるようにAllowOverride Allで
-1. ページとパーツの作成タスクを叩いてDBとテンプレートの同期をする
-    - cacheとlogディレクトリは777に
-    - パーツ作成タスク: php symfony weloxcms:part-create
-    - ページ作成タスク: php symfony weloxcms:page-create
+1. symfony側での作業
+    - cacheとlogディレクトリ配下は777に
+    - ページとパーツの作成タスクを叩いてDBとテンプレートの同期をする
+        - パーツ作成タスク: php symfony weloxcms:part-create
+        - ページ作成タスク: php symfony weloxcms:page-create
 1. フロントエンドと管理画面(/backend_dev.php/)にアクセスを確認
 
 
