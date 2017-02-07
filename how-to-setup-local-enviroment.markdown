@@ -42,6 +42,14 @@
 - 管理画面に開発者モードでログインするには/backend_dev.php/dev/enterでログイン
 - 簡単なPCのブラウザでのフロントエンド確認はUAをiPadにしてアクセス
 
+#### メーカー向け管理画面のローカル環境構築
+
+- http://gitlab.welox.jp/getmovie/getmoviemaker　からgitでソースを持ってくる
+- 設定
+    - ./config/const.phpを自身の環境にあわせて書き換え
+1. Apache側の設定
+    - ./publicをDocumentRootに
+
 ## ガラケー版
 
 1.  GetMovieFPのプロジェクトからgitでソースをもってくる。
