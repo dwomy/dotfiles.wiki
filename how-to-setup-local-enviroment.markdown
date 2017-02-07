@@ -44,7 +44,7 @@
 
 #### メーカー向け管理画面のローカル環境構築
 
-- http://gitlab.welox.jp/getmovie/getmoviemaker　からgitでソースを持ってくる
+- [リポジトリ](http://gitlab.welox.jp/getmovie/getmoviemaker)からgitでソースを持ってくる
 - 設定
     - ./config/const.phpを自身の環境にあわせて書き換え
 1. Apache側の設定
