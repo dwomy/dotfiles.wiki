@@ -7,7 +7,7 @@
 #### [機能](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/functions)
 #### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
 #### [よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
-#### [TODO:メーカー向け管理画面]()
+#### [TODO:メーカー向け管理画面(maker.getmovie.jp)]()
 
 ### ガラケー版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
