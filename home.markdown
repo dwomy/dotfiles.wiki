@@ -4,9 +4,10 @@
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_server)
 #### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
 #### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
-#### [機能]()
+#### [機能](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/functions)
 #### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
 #### [よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
+#### [TODO:メーカー向け管理画面]()
 
 ### ガラケー版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
