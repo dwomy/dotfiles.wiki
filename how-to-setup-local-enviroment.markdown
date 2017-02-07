@@ -49,6 +49,7 @@
     - ./config/const.phpを自身の環境にあわせて書き換え
 1. Apache側の設定
     - ./publicをDocumentRootに
+1. rootにある.htaccessを読み込まれるようにする
 
 ## ガラケー版
 
