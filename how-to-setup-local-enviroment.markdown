@@ -50,6 +50,8 @@
 1. Apache側の設定
     - ./publicをDocumentRootに
 1. rootにある.htaccessを読み込まれるようにする
+1. pearの必要パッケージインストール
+    - Auth
 
 ## ガラケー版
 
