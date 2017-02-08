@@ -52,6 +52,7 @@
 1. rootにある.htaccessを読み込まれるようにする
 1. pearの必要パッケージインストール
     - Auth
+    - Smarty
 
 ## ガラケー版
 
