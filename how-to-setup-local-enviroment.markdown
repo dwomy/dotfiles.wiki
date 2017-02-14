@@ -59,5 +59,29 @@
 ## ガラケー版
 
 1.  GetMovieFPのプロジェクトからgitでソースをもってくる。
+1. DBの設定
+    - public/class/commonDB.php を編集
+        - commonDBクラスの宣言冒頭部分で接続情報を格納している箇所があるのでそこを環境にあわせて編集
+1. ソースの調整（バッドノウハウともいう
+    - テスト環境でアクセスしやすくする調整
+```php
+// アクセスデバイスを抽出する処理(public/common/get_device.php)で/*side7*/のコメントのルートに入れるように
+diff --git a/public/common/get_device.php b/public/common/get_device.php
+index 8dadccb..f326183 100644
+--- a/public/common/get_device.php
++++ b/public/common/get_device.php
+@@ -67,7 +67,7 @@ switch(true){
+             $serialNumber ="D3C0sHe";
+             $ua = "DoCoMo";
+         }
+-        if( $_SERVER['REMOTE_ADDR'] === "160.16.123.183")
++        if( $_SERVER['REMOTE_ADDR'] === "160.16.123.183" || $_SERVER['REMOTE_ADDR'] === "your local remote addr")
+         {
+             /*side7*/
+             $serialNumber ="SIDE7ms";
+```
+1. アクセス確認
+    - フロントエンド
+    - 管理画面 > adprg/
 1. TODO: 以下記述
 
