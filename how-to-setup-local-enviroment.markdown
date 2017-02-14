@@ -19,7 +19,7 @@
     - 基本的にstagingとmasterを持ってくればいいです
 1. DB(mysql)にダンプデータを突っ込む
     - ダンプデータ
-        - 2017/01/31時点　 /home/backup/temp/配下に置いてる
+        - 2017/01/31時点　 STG環境(stgi.getmovie.jp)の/home/backup/temp/配下に置いてる
     - cms_condig.name = "base_url"のvalueをローカルのURLにしておく
 1. 設定ファイルの確認
     - config/database.ymlにDB設定を記述
