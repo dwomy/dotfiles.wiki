@@ -69,7 +69,7 @@
         - commonDBクラスの宣言冒頭部分で接続情報を格納している箇所があるのでそこを環境にあわせて編集
 1. DB(mysql)にダンプデータを突っ込む
     - ダンプデータ
-        - 2017/01/31時点　 STG環境(stgi.getmovie.jp)の/home/backup/temp/配下に置いてる
+        - 2017/02/14時点　 STG環境(stgi.getmovie.jp)の/home/backup/temp/配下に置いてる
 1. ソースの調整（バッドノウハウともいう
     - テスト環境でアクセスしやすくする調整
 
@@ -89,9 +89,11 @@ index 8dadccb..f326183 100644
              /*side7*/
              $serialNumber ="SIDE7ms";
 ```
-
+1. Apache側の設定
+    - public をDocumentRootにする
+    - public 配下は.htaccessできるようにAllowOverride Allで
 1. アクセス確認
     - フロントエンド
     - 管理画面 > adprg/
-1. TODO: 以下記述
+
 
