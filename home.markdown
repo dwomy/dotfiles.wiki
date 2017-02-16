@@ -3,6 +3,7 @@
 # スマートフォン版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_server)
 #### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
+##### [管理画面(旧ページ)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
 #### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
 #### [機能](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/functions)
 #### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
@@ -15,12 +16,6 @@
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
-
-
-#### スマートフォン版
-##### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
-##### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/about-i.getmovie)
-##### [ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/about-i.getmovie)
 
 
 #### [ガラケー版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-getmovie)
