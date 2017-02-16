@@ -1,6 +1,6 @@
 #### [ローカル環境構築](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/how-to-setup-local-enviroment)
 
-## スマートフォン版
+# スマートフォン版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_server)
 #### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
 #### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
@@ -11,7 +11,7 @@
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
 
-## ガラケー版
+# ガラケー版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
