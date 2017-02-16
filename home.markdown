@@ -17,10 +17,6 @@
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
 
-
-#### [ガラケー版](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-getmovie)
-
-
 マイページ
 　メインフォルダ
 　　取得順、新着順、マイベスト順とあるが、マイベスト順だけテンプレートが違う。
