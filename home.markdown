@@ -8,10 +8,13 @@
 #### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
 #### [よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
 #### [TODO:メーカー向け管理画面(maker.getmovie.jp)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/maker_getmovie_jp)
+#### TODO:改修と本番反映までの手順
+#### TODO:トラブル時の調査指針
 
 ### ガラケー版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
-
+#### TODO:改修と本番反映までの手順
+#### TODO:トラブル時の調査指針
 
 
 #### スマートフォン版
