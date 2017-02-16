@@ -41,7 +41,8 @@ device idに該当する会員がいない
 ・OK
 問題なし
 
-リンク
+# リンク
+
 [git](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/git)
 [Pivotal_trakcer](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Pivotal_Tracker)
 [Notification](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/notification)
