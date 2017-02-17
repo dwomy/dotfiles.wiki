@@ -1,4 +1,7 @@
+ガラケー・スマホ共にclosedなissueを「配信停止」で検索かけると過去の作業issueと関連コミットが出てくるので参考にしてください。
+
 ## 対応方法・スマホ
+
 /DOCUMENTROOT/lib/model/doctrine/Content.class.php
 上記ファイル内のpublic static $nonActiveContentsに追加。
 メーカーは$nonActiveMakersに追加。
