@@ -14,6 +14,9 @@
 |dbm|172.16.13.22|Xeon E5-2690 0 @ (2.90GHz)*2|32GB|225GB (SAS 15krpm 140GBx4 HWRAID10)|
 |sdb01|172.16.13.24|Xeon E5-2670 *2|32GB|SAS 300GB * 4 RAID10|
 |sdb02|172.16.13.25|Xeon E5-2670 *2|32GB|SAS 300GB * 4 RAID10|
+|new-sdb01|172.16.13.26|||
+|new-sdb02|172.16.13.27|||
+|new-sdb03|172.16.13.28|||
 
 ### 備考
 *www11からwww12～www17に対して5分毎に自動でrsync実行。
