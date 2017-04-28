@@ -35,6 +35,10 @@ mdbへの接続はwww1からssh db1を行い、sdbへはdb1でrootになった�
 
 ステージングサーバーへはssh stgi.getmovie.jp で接続してください
 
+2017/04/28時点のBasic認証情報
+ID: side7
+pass:opccd9gv
+
 ### サーバ変更履歴
 2014/11/11
 新DBサーバとしてsdb01,sdb02を追加(ビットアイルレンタルサーバ)
