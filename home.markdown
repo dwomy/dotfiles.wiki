@@ -11,6 +11,7 @@
 #### [TODO:メーカー向け管理画面(maker.getmovie.jp)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/maker_getmovie_jp)
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
+#### [パーツの使われどころ](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/parts)
 
 # ガラケー版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
