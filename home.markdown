@@ -12,6 +12,8 @@
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
 #### [パーツの使われどころ](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/parts)
+#### [リリース手順](how-to-release)
+
 
 # ガラケー版
 #### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
