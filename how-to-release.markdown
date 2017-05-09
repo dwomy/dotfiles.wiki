@@ -20,6 +20,6 @@
 1. pullして他のサーバーにソースを同期させる
    - sudo git pull origin master
    - sudo /root/bin/rsync.sh
-    - ※不要なテンプレートが管理されているため、checkoutやresetなどテンプレートファイルが巻き戻るコマンドを打たないように注意
+    - ※管理しなくてもいいのにテンプレートファイルがgit管理されているため、checkoutやresetなどテンプレートファイルが巻き込む可能性のあるコマンドに注意
 
 
