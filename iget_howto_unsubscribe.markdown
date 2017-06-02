@@ -9,6 +9,11 @@
 delete from cart where content_id in (コンテンツID);
 delete from member_favorite where content_id in (ID);
 
+www11iからDB接続してSQL流す
+mysql -h 172.16.13.22 -u iget -p i_getmovie_jp
+パスワードは cat kobincms/config/databases.yml を参照
+トランザクション貼ってやろうね
+
 ## 対応方法・ガラケー
 /home/htdocs/getmovie.jp/public/class/settingsClass.php
 上記ファイル内のpublic static $nonActiveContentsに追加。
