@@ -18,6 +18,20 @@
 |new-sdb02|172.16.13.27|||
 |new-sdb03|172.16.13.28|||
 
+```
+2017/06/19時点のDBサーバースペック
+
+HOST		CPU													RAM											STORAGE
+Master	"	" Xeon(R) CPU E5-2690 2.90GHz *2(8core 16thread)"	"32GB(4GB 1333 1600 DDR3 / UDIMM)*8"		225GB (SAS 15krpm 140GBx4 HW RAID10)
+					
+Slave1		"Xeon(R) CPU E5-2430L 2.00GHz *2(6core 12thread)"	"32GB(4GB 1333 DDR3 / UDIMM)*8"				272GB(SAS 15krpm 136GBx4 HW RAID10)
+		
+Slave2		"Xeon(R) CPU E5-2430L 2.00GHz *2(6core 12thread)"	"32GB(4GB 1333 DDR3 / UDIMM)*8"				272GB(SAS 15krpm 136GBx4 HW RAID10)
+		
+
+Slave3		"Xeon(R) CPU L5630  @ 2.13GHz	*2 (4core 16thread)"	"64GB(16GB 1066 1333 DDR3 / RDIMM)*4"	300GB
+```
+
 ### 備考
 *www11からwww12～www17に対して5分毎に自動でrsync実行。
 *ログインに複数回失敗すると接続元がiptablesのルールにDROPで自動追加されるので別ルートで入って解除が必要
