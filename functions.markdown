@@ -22,3 +22,18 @@
     - 本番環境もSTG環境もクライアント側で許容ドメインを設定してもらう必要あり
 - YahooIDでのログイン
     - 本番環境もSTG環境もクライアント側で許容ドメインを設定してもらう必要あり
+```text
+例: YahooのSTG環境設定例、これをクライアント側に伝えて変えてもらったりする
+サイトURL：
+https://appstgi.getmovie.jp
+
+アプリケーションID：
+dj0zaiZpPUxEQVdRalRTYlpGdiZzPWNvbnN1bWVyc2VjcmV0Jng9NjQ-
+
+シークレット：
+baf7889b54bab457a4b4c1800ab389a08426bd00
+
+コールバックURL：
+https://appstgi.getmovie.jp/yahoo/loginReceive
+https://appstgi.getmovie.jp/change_member_type/changeToYahoo
+```
