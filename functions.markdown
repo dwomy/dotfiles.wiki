@@ -38,3 +38,10 @@ baf7889b54bab457a4b4c1800ab389a08426bd00
 https://appstgi.getmovie.jp/yahoo/loginReceive
 https://appstgi.getmovie.jp/change_member_type/changeToYahoo
 ```
+
+### 未分類
+
+- config/key/frontend.gachikey => 広告ASPとの繋ぎ込み処理でユニークなIDを発行する為に使用
+    - 使用する度にインクリメントしている
+    - ファイルパスはwelox.ymlで定義してます
+
