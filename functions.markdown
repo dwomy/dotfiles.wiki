@@ -42,6 +42,7 @@ https://appstgi.getmovie.jp/change_member_type/changeToYahoo
 
 ### 未分類
 
+- 管理画面のプレビューで使われてる会員IDは、lib/vendor/welox/User/wxPreviewUser.phpで設定されている
 - config/key/frontend.gachikey => 広告ASPとの繋ぎ込み処理でユニークなIDを発行する為に使用
     - 使用する度にインクリメントしている
     - ファイルパスはwelox.ymlで定義してます
