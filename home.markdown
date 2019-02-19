@@ -5,7 +5,7 @@
 #### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
 ##### [管理画面(旧ページ)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
 #### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
-#### [機能](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/functions)
+#### [機能メモ](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/functions)
 #### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
 #### [よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
 #### [TODO:メーカー向け管理画面(maker.getmovie.jp)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/maker_getmovie_jp)
