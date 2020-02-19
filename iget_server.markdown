@@ -45,13 +45,21 @@ webへの接続は ssh i.getmovie.jp -p 22221　でweb1
 mdbへの接続はwww1からssh db1を行い、sdbへはdb1でrootになった後　ssh db4 (sdb1) / ssh db5 (sdb2)
 
 
-### ステージングサーバーへの接続
+### ステージングサーバー
 
+#### 接続
 ステージングサーバーへはssh stgi.getmovie.jp で接続してください
 
 2017/04/28時点のBasic認証情報
 ID: side7
 pass:opccd9gv
+
+#### 構成
+
+LB: 
+web01
+web02  // httpsはこちらに寄せてる
+db
 
 ### サーバ変更履歴
 2014/11/11
