@@ -1,11 +1,15 @@
 ## 各種ツール
 
 ### munin (サーバ負荷監視)
-http://122.208.118.201:88/munin/
+
+http://221.116.240.82:88/munin/
 BASIC認証
 ID :: iget
 PW :: KQXgBdqM
 
+### Xymon
+
+http://221.116.240.82:88/xymon/
 
 ### memcached管理ツール
 
