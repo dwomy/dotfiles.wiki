@@ -1,22 +1,22 @@
-#### [ローカル環境構築](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/how-to-setup-local-enviroment)
+#### [ローカル環境構築](https://gitlab.com/getmovie/getmoviesp/wikis/how-to-setup-local-enviroment)
 
 # スマートフォン版
-#### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_server)
-#### [管理画面](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_backend_page)
-##### [管理画面(旧ページ)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/abount-i.getmovie)
-#### [各種ツール](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_tools)
-#### [機能メモ](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/functions)
-#### [データベース](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_db)
-#### [よくある依頼への対応方法](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/iget_howto)
-#### [TODO:メーカー向け管理画面(maker.getmovie.jp)](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/maker_getmovie_jp)
+#### [サーバ情報](https://gitlab.com/getmovie/getmoviesp/wikis/iget_server)
+#### [管理画面](https://gitlab.com/getmovie/getmoviesp/wikis/iget_backend_page)
+##### [管理画面(旧ページ)](https://gitlab.com/getmovie/getmoviesp/wikis/abount-i.getmovie)
+#### [各種ツール](https://gitlab.com/getmovie/getmoviesp/wikis/iget_tools)
+#### [機能メモ](https://gitlab.com/getmovie/getmoviesp/wikis/functions)
+#### [データベース](https://gitlab.com/getmovie/getmoviesp/wikis/iget_db)
+#### [よくある依頼への対応方法](https://gitlab.com/getmovie/getmoviesp/wikis/iget_howto)
+#### [TODO:メーカー向け管理画面(maker.getmovie.jp)](https://gitlab.com/getmovie/getmoviesp/wikis/maker_getmovie_jp)
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
-#### [パーツの使われどころ](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/parts)
+#### [パーツの使われどころ](https://gitlab.com/getmovie/getmoviesp/wikis/parts)
 #### [リリース手順](how-to-release)
 
 
 # ガラケー版
-#### [サーバ情報](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Feature_phone_Server)
+#### [サーバ情報](https://gitlab.com/getmovie/getmoviesp/wikis/Feature_phone_Server)
 #### TODO:改修と本番反映までの手順
 #### TODO:トラブル時の調査指針
 
@@ -46,6 +46,6 @@ device idに該当する会員がいない
 
 # リンク
 
-[git](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/git)
-[Pivotal_trakcer](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/Pivotal_Tracker)
-[Notification](http://gitlab.welox.jp/getmovie/getmoviesp/wikis/notification)
+[git](https://gitlab.com/getmovie/getmoviesp/wikis/git)
+[Pivotal_trakcer](https://gitlab.com/getmovie/getmoviesp/wikis/Pivotal_Tracker)
+[Notification](https://gitlab.com/getmovie/getmoviesp/wikis/notification)
