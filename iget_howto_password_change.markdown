@@ -1,4 +1,4 @@
-select sha1("sf_guard_userのsaltと変更したいパスワードの文字列結合");
+select sha1("sf_guard_userテーブルのsaltと変更したいパスワードの文字列結合");  
 select結果をsf_guard_userの該当レコードのpasswordに入れる。
 
 
